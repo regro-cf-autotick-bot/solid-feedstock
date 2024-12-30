@@ -1,11 +1,11 @@
-About solid
-===========
+About solid-feedstock
+=====================
+
+Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/solid-feedstock/blob/main/LICENSE.txt)
 
 Home: https://api.kde.org/frameworks/solid/html/index.html
 
 Package license: BSD-3-Clause AND LGPL-2.0-only AND LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-3.0-only AND LicenseRef-KDE-Accepted-LGPL
-
-Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/solid-feedstock/blob/main/LICENSE.txt)
 
 Summary: Desktop hardware abstraction
 
@@ -120,7 +120,7 @@ available continuous integration services. Thanks to the awesome service provide
 [CircleCI](https://circleci.com/), [AppVeyor](https://www.appveyor.com/),
 [Drone](https://cloud.drone.io/welcome), and [TravisCI](https://travis-ci.com/)
 it is possible to build and upload installable packages to the
-[conda-forge](https://anaconda.org/conda-forge) [Anaconda-Cloud](https://anaconda.org/)
+[conda-forge](https://anaconda.org/conda-forge) [anaconda.org](https://anaconda.org/)
 channel for Linux, Windows and OSX respectively.
 
 To manage the continuous integration and simplify feedstock maintenance
